@@ -99,3 +99,21 @@ npx playwright show-report
 **Sasivardhan**
 
 GitHub: https://github.com/Sasivardhan007
+## Test Execution Summary
+
+### Latest Test Results
+
+- Total Tests: 33
+- Passed: 33
+- Failed: 0
+
+### Cross-Browser Testing
+
+| Browser | Tests | Result |
+|---|---:|---|
+| Chromium | 11 | Passed |
+| Firefox | 11 | Passed |
+| WebKit | 11 | Passed |
+
+All 33 automated tests passed successfully
+across all three browsers.
